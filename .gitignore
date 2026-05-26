@@ -1,0 +1,26 @@
+# Virtual Environment
+**/venv/
+venv/
+ENV/
+env/
+
+# Python Cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Local configuration / results
+**/results/*.npy
+**/results/*.png
+**/models/*.h5
+**/models/*.pkl
